@@ -24,9 +24,11 @@ requirements:
     - uv-build >=0.11.32,<0.12
   run:
     - python >=${{ python_min }}
-    - anycorn >=0.19.0,<0.21.0
-    - fastapi-core >=0.136.0,<1.0.0
-    - fps >=0.6.3,<0.7.0
+    - anycorn >=0.20.2,<0.21.0
+    - click >=8.1.8,<9
+    - fastapi-core >=0.137.2,<1.0.0
+    - fps >=0.6.10,<0.7.0
+    - jupyverse-api >=0.16.0,<0.17.0
     - fps-contents >=0.11.6,<0.12.0
     - fps-file-watcher >=0.2.2,<0.3.0
     - fps-kernel-subprocess >=0.2.6,<0.3.0
