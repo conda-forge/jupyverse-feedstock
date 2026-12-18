@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.14.21"
+  version: "0.15.0"
 
 package:
   name: jupyverse
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/j/jupyverse/jupyverse-${{ version }}.tar.gz
-    sha256: be34723b9561528aa157e97a76eb153f3c9206a565903bf75af0c5b22390f872
+    sha256: 2bb994bd82b254aa8f399f9297823ecba955553bc578b9e4ebb613fd986207a2
 
 build:
   noarch: python
@@ -24,9 +24,11 @@ requirements:
     - uv-build >=0.11.32,<0.12
   run:
     - python >=${{ python_min }}
-    - anycorn >=0.19.0,<0.21.0
-    - fastapi-core >=0.136.0,<1.0.0
-    - fps >=0.6.3,<0.7.0
+    - anycorn >=0.20.2,<0.21.0
+    - click >=8.1.8,<9
+    - fastapi-core >=0.137.2,<1.0.0
+    - fps >=0.6.10,<0.7.0
+    - jupyverse-api >=0.16.0,<0.17.0
     - fps-contents >=0.11.6,<0.12.0
     - fps-file-watcher >=0.2.2,<0.3.0
     - fps-kernel-subprocess >=0.2.6,<0.3.0
